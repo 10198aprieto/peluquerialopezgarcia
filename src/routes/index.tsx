@@ -93,7 +93,7 @@ const HISTORIA = [
 
 
 
-const SITE = "https://peluquerialopezgarcia.lovable.app";
+const SITE = "https://peluquerialopezgarcia.es";
 
 export const Route = createFileRoute("/")({
   component: Index,
