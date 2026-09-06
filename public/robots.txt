@@ -59,4 +59,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://peluquerialopezgarcia.lovable.app/sitemap.xml
+Sitemap: https://peluquerialopezgarcia.es/sitemap.xml

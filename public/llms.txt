@@ -8,7 +8,7 @@
 - Dirección: Calle Delicias, 17, 47013 Valladolid, España (barrio de Las Delicias)
 - Teléfono: +34 983 08 27 85
 - Cita previa: por teléfono
-- Web: https://peluquerialopezgarcia.lovable.app/
+- Web: https://peluquerialopezgarcia.es/
 - Instagram: https://www.instagram.com/peluquerialopezgarcia/
 - Facebook: https://www.facebook.com/peluquerialopezgarcia
 - Idioma: español (es-ES)
@@ -38,6 +38,6 @@
 - Ruta: https://www.google.com/maps/dir/?api=1&destination=Peluquer%C3%ADa+L%C3%B3pez+Garc%C3%ADa%2C+Calle+Delicias+17%2C+Valladolid
 
 ## Páginas
-- Inicio: https://peluquerialopezgarcia.lovable.app/
-- Aviso legal: https://peluquerialopezgarcia.lovable.app/aviso-legal
-- Política de privacidad: https://peluquerialopezgarcia.lovable.app/politica-privacidad
+- Inicio: https://peluquerialopezgarcia.es/
+- Aviso legal: https://peluquerialopezgarcia.es/aviso-legal
+- Política de privacidad: https://peluquerialopezgarcia.es/politica-privacidad
