@@ -40,7 +40,7 @@ function AvisoLegal() {
         ostenta: LOGARVA C.B., provista de NIF: E-47706841 e inscrita en: No consta / no aplica con
         los siguientes datos registrales: Entidad constituida mediante contrato privado, dada de alta
         en el Censo de Obligados Tributarios de la Agencia Tributaria de España con el NIF/CIF
-        E47706841., cuyo representante es: No consta, y cuyos datos de contacto son:
+        E47706841., cuyo representante es: LOGARVA C.B., y cuyos datos de contacto son:
       </P>
       <UL
         items={[
@@ -188,7 +188,7 @@ function AvisoLegal() {
 
       <H2>V. Propiedad intelectual e industrial</H2>
       <P>
-        Peluquería López García por sí o como parte cesionaria, es titular de todos los derechos de
+        Mateo Fernández Prieto por sí o como parte cesionaria, es titular de todos los derechos de
         propiedad intelectual e industrial del Sitio Web, así como de los elementos contenidos en el
         mismo (a título enunciativo y no exhaustivo, imágenes, sonido, audio, vídeo, software o
         textos, marcas o logotipos, combinaciones de colores, estructura y diseño, selección de
@@ -203,7 +203,7 @@ function AvisoLegal() {
         quedan expresamente prohibidas la reproducción, la distribución y la comunicación pública,
         incluida su modalidad de puesta a disposición, de la totalidad o parte de los contenidos de
         esta página web, con fines comerciales, en cualquier soporte y por cualquier medio técnico,
-        sin la autorización de Peluquería López García.
+        sin la autorización de Mateo Fernández Prieto.
       </P>
       <P>
         El Usuario se compromete a respetar los derechos de propiedad intelectual e industrial de
@@ -216,7 +216,7 @@ function AvisoLegal() {
       <P>
         En caso de que el Usuario o tercero considere que cualquiera de los Contenidos del Sitio Web
         suponga una violación de los derechos de protección de la propiedad intelectual, deberá
-        comunicarlo inmediatamente a Peluquería López García a través de los datos de contacto del
+        comunicarlo inmediatamente a Mateo Fernández Prieto a través de los datos de contacto del
         apartado de INFORMACIÓN GENERAL de este Aviso Legal y Condiciones Generales de Uso.
       </P>
 

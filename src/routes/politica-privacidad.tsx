@@ -57,7 +57,7 @@ function PoliticaPrivacidad() {
         es: LOGARVA C.B., provista de NIF/CIF: E-47706841 e inscrito en: No aplica / no inscrito con
         los siguientes datos registrales: Entidad constituida mediante contrato privado, dada de alta
         en el Censo de Obligados Tributarios de la Agencia Tributaria de España con el NIF/CIF
-        E47706841., cuyo representante es: No consta (en adelante, Responsable del tratamiento). Sus
+        E47706841., cuyo representante es: LOGARVA C.B. (en adelante, Responsable del tratamiento). Sus
         datos de contacto son los siguientes:
       </P>
       <UL

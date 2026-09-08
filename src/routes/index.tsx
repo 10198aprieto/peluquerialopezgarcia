@@ -242,7 +242,7 @@ const FAQ = [
   },
   {
     q: "¿Qué servicios ofrecéis?",
-    a: "Corte y peinado de mujer y hombre, color y mechas (balayage, babylights, retoque de raíz), tratamientos capilares, alisados y ondas, recogidos para eventos y peluquería infantil.",
+    a: "Corte y peinado de mujer y hombre, color y mechas (balayage, babylights, retoque de raíz), tratamientos capilares, alisados y ondas, recogidos para eventos y peluquería infantil. Consulta si ofrecemos otros servicios llamando al 983 08 27 85.",
   },
   {
     q: "¿Con qué productos trabajáis?",
@@ -766,7 +766,7 @@ function Index() {
 
           <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-primary-foreground/50">
             <p>
-              © {new Date().getFullYear()} Peluquería López García · Las Delicias, Valladolid
+              © {new Date().getFullYear()} Peluquería López García · Las Delicias, Valladolid | Diseño: Mateo Fernández Prieto
             </p>
             <Link to="/aviso-legal" className="underline transition-colors hover:text-primary-foreground">
               Aviso legal
