@@ -58,7 +58,7 @@ export function LegalLayout({
       <footer className="border-t border-border py-8">
         <p className="mx-auto max-w-3xl px-4 text-xs text-muted-foreground lg:px-8">
           © {new Date().getFullYear()} Peluquería López García · LOGARVA C.B. · Calle Delicias, 17,
-          47013 Valladolid
+          47013 Valladolid | Diseño: Mateo Fernández Prieto
         </p>
       </footer>
     </div>
