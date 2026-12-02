@@ -19,6 +19,7 @@ import { motion } from "framer-motion";
 import { Reveal } from "@/components/Reveal";
 import { GoogleReviews } from "@/components/GoogleReviews";
 import { ReviewsBanner } from "@/components/ReviewsBanner";
+import { VapourText } from "@/components/ui/vapour-text-effect";
 
 import { Link } from "@tanstack/react-router";
 
@@ -355,7 +356,11 @@ function Index() {
             <h1 className="max-w-3xl font-display text-4xl leading-[1.05] text-primary-foreground sm:text-6xl lg:text-7xl">
               Peluquería de familia,
               <br />
-              <em className="text-accent-soft">para tu familia</em>
+              <em className="text-accent-soft">
+                <VapourText vaporizeDuration={2.6} waitDuration={4}>
+                  para tu familia
+                </VapourText>
+              </em>
             </h1>
             <p className="mt-5 max-w-xl text-base text-primary-foreground/85 sm:text-lg">
               13 años cortando, cuidando y aconsejando en Las Delicias. Siempre con cita previa, en
