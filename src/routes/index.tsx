@@ -20,6 +20,7 @@ import { Reveal } from "@/components/Reveal";
 import { GoogleReviews } from "@/components/GoogleReviews";
 import { ReviewsBanner } from "@/components/ReviewsBanner";
 import { VapourText } from "@/components/ui/vapour-text-effect";
+import { FestiveBanner } from "@/components/FestiveBanner";
 
 import { Link } from "@tanstack/react-router";
 
@@ -397,6 +398,9 @@ function Index() {
           </Reveal>
         </div>
       </section>
+
+      {/* Mensaje de felices fiestas (se quita el 10 de enero de 2027) */}
+      <FestiveBanner />
 
       {/* Banner de reseñas de Google */}
       <ReviewsBanner />

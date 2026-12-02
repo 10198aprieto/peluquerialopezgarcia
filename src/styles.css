@@ -177,3 +177,42 @@
     display: none;
   }
 }
+
+/*
+ * Banda de felices fiestas: cinta en bucle continuo y destello que la cruza.
+ * Se desactivan con prefers-reduced-motion (el componente no las aplica).
+ */
+@keyframes festive-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes festive-sheen {
+  0% {
+    transform: translateX(0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  60% {
+    transform: translateX(400%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(400%);
+    opacity: 0;
+  }
+}
+
+@utility festive-marquee {
+  animation: festive-marquee 26s linear infinite;
+}
+
+@utility festive-sheen {
+  animation: festive-sheen 7s ease-in-out infinite;
+}
