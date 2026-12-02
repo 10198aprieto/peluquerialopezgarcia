@@ -157,9 +157,14 @@ export function VapourText({
     if (!ctx) return false;
 
     const word = wordsRef.current[indexRef.current % wordsRef.current.length] ?? "";
+    canvas.dataset.text = word;
     ctx.clearRect(0, 0, canvas.width, canvas.height);
     ctx.fillStyle = `rgb(${r}, ${g}, ${b})`;
     ctx.font = `${style.fontStyle} ${style.fontWeight} ${fontSize * dpr}px ${style.fontFamily}`;
+    const measuredWidth = ctx.measureText(word).width;
+    if (measuredWidth > canvas.width) {
+      ctx.font = `${style.fontStyle} ${style.fontWeight} ${(fontSize * dpr * canvas.width) / measuredWidth}px ${style.fontFamily}`;
+    }
     ctx.textAlign = "left";
     ctx.textBaseline = "middle";
     ctx.imageSmoothingEnabled = true;
@@ -411,14 +416,23 @@ export function VapourText({
   ]);
 
   return (
-    <span ref={wrapperRef} className={cn("relative inline-block", className)}>
+    <span ref={wrapperRef} className={cn("relative inline-grid max-w-full", className)}>
       <span
         ref={textRef}
         style={ready ? { color: "transparent" } : undefined}
-        className="transition-colors duration-300"
+        className="col-start-1 row-start-1 transition-colors duration-300"
       >
         {children}
       </span>
+      {words.map((word, index) => (
+        <span
+          key={`${index}-${word}`}
+          aria-hidden="true"
+          className="invisible col-start-1 row-start-1 whitespace-nowrap"
+        >
+          {word}
+        </span>
+      ))}
       <canvas
         ref={canvasRef}
         aria-hidden="true"

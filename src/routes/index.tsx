@@ -357,8 +357,22 @@ function Index() {
               Peluquería de familia,
               <br />
               <em className="text-accent-soft">
-                <VapourText vaporizeDuration={2.6} waitDuration={4}>
-                  para tu familia
+                <VapourText
+                  vaporizeDuration={2.6}
+                  waitDuration={4}
+                  texts={[
+                    "Para tu familia",
+                    "Para tus amigos",
+                    "Para tus primos",
+                    "Para tu mujer",
+                    "Para tus nietos",
+                    "Para tus sobrinos",
+                    "Para tu novia",
+                    "Para tus padres",
+                    "Para ti",
+                  ]}
+                >
+                  Para tu familia
                 </VapourText>
               </em>
             </h1>
