@@ -157,7 +157,7 @@ export function VapourText({
     if (!ctx) return false;
 
     const word = wordsRef.current[indexRef.current % wordsRef.current.length] ?? "";
-    canvas.dataset.text = word;
+    canvas.dataset["text"] = word;
     ctx.clearRect(0, 0, canvas.width, canvas.height);
     ctx.fillStyle = `rgb(${r}, ${g}, ${b})`;
     ctx.font = `${style.fontStyle} ${style.fontWeight} ${fontSize * dpr}px ${style.fontFamily}`;
