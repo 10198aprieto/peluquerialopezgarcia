@@ -85,9 +85,9 @@ const HISTORIA = [
       "Cumplimos una década con muchas de las personas que entraron por la puerta el primer año y que todavía confían en nosotras. Familias enteras: abuelas, madres, hijas y los peques con su primer corte.",
   },
   {
-    year: "2026",
+    year: "2027",
     emoji: "✨",
-    title: "Más de 13 años cuidando tu cabello",
+    title: "Más de 14 años cuidando tu cabello",
     desc:
       "Hoy seguimos en el mismo sitio, siempre con cita previa para dedicarte todo el tiempo que necesitas, y con la misma idea del primer día: que salgas por la puerta contenta con tu pelo.",
   },
@@ -252,7 +252,7 @@ const FAQ = [
   },
   {
     q: "¿Desde cuándo estáis abiertos?",
-    a: "Desde el 11 de mayo de 2013. Llevamos más de 13 años en la misma dirección del barrio de Las Delicias.",
+    a: "Desde el 11 de mayo de 2013. Llevamos más de 14 años en la misma dirección del barrio de Las Delicias.",
   },
   {
     q: "¿Cuánto cuestan los servicios?",
@@ -378,7 +378,7 @@ function Index() {
               </em>
             </h1>
             <p className="mt-5 max-w-xl text-base text-primary-foreground/85 sm:text-lg">
-              13 años cortando, cuidando y aconsejando en Las Delicias. Siempre con cita previa, en
+              14 años cortando, cuidando y aconsejando en Las Delicias. Siempre con cita previa, en
               la calle Delicias, 17.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -428,7 +428,7 @@ function Index() {
             </p>
             <dl className="mt-8 grid grid-cols-3 gap-4 border-t border-border pt-6">
               {[
-                ["13", "años en el barrio"],
+                ["14", "años en el barrio"],
                 ["Cotril", "producto profesional"],
                 ["Cita", "siempre previa"],
               ].map(([k, v]) => (
