@@ -22,6 +22,7 @@
 - Viernes: 9:00–19:00
 - Sábado: 9:00–14:00
 - Domingo: cerrado
+- Festivo: el viernes 1 de enero de 2027 no se abre
 
 ## Servicios
 - Corte y peinado (mujer y hombre)

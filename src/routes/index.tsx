@@ -21,6 +21,7 @@ import { GoogleReviews } from "@/components/GoogleReviews";
 import { ReviewsBanner } from "@/components/ReviewsBanner";
 import { VapourText } from "@/components/ui/vapour-text-effect";
 import { FestiveBanner } from "@/components/FestiveBanner";
+import { HolidayNotice, useHolidayActive } from "@/components/HolidayNotice";
 
 import { Link } from "@tanstack/react-router";
 
@@ -236,7 +237,7 @@ const FAQ = [
   },
   {
     q: "¿Cuál es el horario de la peluquería?",
-    a: "Lunes cerrado. De martes a jueves, de 9:30 a 13:30 y de 16:00 a 19:00. Viernes de 9:00 a 19:00. Sábado de 9:00 a 14:00. Domingo cerrado.",
+    a: "Lunes cerrado. De martes a jueves, de 9:30 a 13:30 y de 16:00 a 19:00. Viernes de 9:00 a 19:00. Sábado de 9:00 a 14:00. Domingo cerrado. El viernes 1 de enero de 2027 no abrimos.",
   },
   {
     q: "¿Hay que pedir cita previa?",
@@ -278,6 +279,7 @@ const TRABAJOS = [
 
 function Index() {
   const [open, setOpen] = useState(false);
+  const holidayActive = useHolidayActive();
   
 
   return (
@@ -594,6 +596,7 @@ function Index() {
                 ))}
               </tbody>
             </table>
+            <HolidayNotice />
             <div className="mt-8 flex items-start gap-3 text-muted-foreground">
               <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-accent" />
               <p>Calle Delicias, 17 · 47013 Valladolid (Barrio de Las Delicias)</p>
@@ -728,6 +731,9 @@ function Index() {
               <p>Mar–Jue: 9:30–13:30 · 16:00–19:00</p>
               <p>Vie: 9:00–19:00 · Sáb: 9:00–14:00</p>
               <p>Lun y Dom: cerrado</p>
+              {holidayActive && (
+                <p className="text-primary-foreground">1 de enero de 2027: cerrado</p>
+              )}
             </div>
             <div>
               <p className="mb-3 text-sm text-primary-foreground">Síguenos</p>

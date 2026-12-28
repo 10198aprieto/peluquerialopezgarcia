@@ -26,6 +26,7 @@ const MARQUEE = [
   "⭐ Nos vemos en 2027",
   "🥂 ¡Chocamos copas!",
   "❄️ Buenas fiestas, Las Delicias",
+  "🚫 El 1 de enero de 2027 no abrimos",
 ];
 
 const FLOATERS = [
