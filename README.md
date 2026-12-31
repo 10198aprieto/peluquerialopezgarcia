@@ -1,53 +1,141 @@
-# Peluquería López García
+# ✂️ Peluquería López García
 
-Landing page de Peluquería López García, salón de peluquería de barrio en Las Delicias (Valladolid), abierto desde el 11 de mayo de 2013.
+**Web oficial de Peluquería López García**, una peluquería familiar situada en el barrio de Las Delicias, Valladolid.
 
-**Web en producción:** https://peluquerialopezgarcia.lovable.app
+🌐 **Web en producción:** [https://peluquerialopezgarcia.es](https://peluquerialopezgarcia.es)
 
-## Sobre el proyecto
+📍 Calle Delicias, 17 · 47013 Valladolid
 
-Sitio web de una sola página (landing) pensado para dar presencia digital propia a un negocio de barrio que hasta ahora solo existía en redes sociales y plataformas de terceros (Facebook, Instagram, Fresha). El diseño mantiene una estética cálida y cercana —coherente con la identidad de "peluquería de familia, para tu familia"— evitando una imagen fría o de cadena.
+---
 
-### Secciones de la web
+## 📖 Sobre el proyecto
 
-- **Inicio** — hero con imagen del local, titular y llamada a la acción para pedir cita
-- **Sobre nosotros** — historia del salón desde 2013 y su relación con el barrio
-- **Servicios** — corte y peinado, color y mechas, tratamientos capilares, alisados y ondas, recogidos y eventos, peluquería infantil
-- **Nuestro trabajo** — carrusel de fotos del local y enlace al feed de Instagram
-- **Reseñas de Google** — valoraciones de clientas
-- **Horario y ubicación** — tabla de horarios y mapa de Google Maps embebido
-- **Contacto** — teléfono, WhatsApp con mensaje precargado, redes sociales
+Este repositorio contiene el código fuente de la página web de Peluquería López García, un negocio familiar que abrió sus puertas el 11 de mayo de 2013.
 
-## Tecnologías
+El proyecto nace con el objetivo de dotar al establecimiento de una presencia digital propia, ofreciendo a sus clientes un espacio donde consultar sus servicios, conocer su historia, descubrir sus trabajos y encontrar fácilmente toda la información necesaria para contactar y solicitar cita previa.
 
-- [Vite](https://vitejs.dev/) + TypeScript
-- [shadcn/ui](https://ui.shadcn.com/) (ver `components.json`)
-- [Bun](https://bun.sh/) como gestor de paquetes
-- ESLint + Prettier
-- Construido y sincronizado con [Lovable](https://lovable.dev)
+La web apuesta por un diseño moderno, cercano y visual, manteniendo la identidad de una peluquería de barrio: **«Peluquería de familia, para tu familia»**.
 
-## Desarrollo local
+## ✨ Características
 
-Requisitos: [Bun](https://bun.sh/) instalado.
+La página web incluye las siguientes secciones y funcionalidades:
+
+- **Inicio:** presentación del establecimiento y acceso directo para solicitar cita.
+- **Historia:** recorrido por la trayectoria de la peluquería desde su apertura en 2013.
+- **Servicios:** información sobre los tratamientos y servicios disponibles.
+- **Nuestro trabajo:** galería fotográfica del salón y acceso a Instagram.
+- **Reseñas:** integración de valoraciones de Google.
+- **Ubicación:** mapa interactivo e indicaciones para llegar andando, en transporte público o en coche.
+- **Preguntas frecuentes:** respuestas a las dudas más habituales de los clientes.
+- **Contacto:** teléfono, acceso directo a WhatsApp y redes sociales.
+
+### 💇 Servicios del establecimiento
+
+- Corte y peinado.
+- Coloración y mechas.
+- Tratamientos capilares.
+- Alisados y ondas.
+- Recogidos y peinados para eventos.
+- Peluquería infantil.
+
+## 🛠️ Tecnologías utilizadas
+
+El proyecto está desarrollado utilizando tecnologías web modernas:
+
+| Tecnología | Utilización |
+|---|---|
+| React | Desarrollo de la interfaz |
+| TypeScript | Tipado y desarrollo |
+| Vite | Herramienta de desarrollo y compilación |
+| Tailwind CSS | Estilos y diseño |
+| shadcn/ui | Componentes de interfaz |
+| Radix UI | Componentes accesibles |
+| Lucide React | Iconografía |
+| Bun | Gestión de paquetes |
+| ESLint | Análisis de código |
+| Prettier | Formateo del código |
+| Lovable | Desarrollo y sincronización del proyecto |
+
+## 🚀 Instalación y desarrollo local
+
+Para ejecutar el proyecto en un entorno local, es necesario tener instalado [Bun](https://bun.sh/).
+
+**1. Clonar el repositorio**
 
 ```bash
 git clone https://github.com/10198aprieto/peluquerialopezgarcia.git
+```
+
+**2. Acceder al directorio**
+
+```bash
 cd peluquerialopezgarcia
+```
+
+**3. Instalar las dependencias**
+
+```bash
 bun install
+```
+
+**4. Iniciar el servidor de desarrollo**
+
+```bash
 bun run dev
 ```
 
-## Despliegue
+Una vez iniciado, Vite mostrará la dirección local desde la que se puede visualizar la página web.
 
-El proyecto se despliega automáticamente desde Lovable y se sincroniza con este repositorio: cualquier cambio hecho en el editor de Lovable se sube a `main`, y cualquier push a `main` se refleja de vuelta en Lovable.
+### Otros comandos disponibles
 
-- **Lovable:** https://lovable.dev/projects/8f95e973-7ea7-4c0b-bfa9-ccae2512c6ba
-- **Producción:** https://peluquerialopezgarcia.lovable.app
+```bash
+# Compilar para producción
+bun run build
 
-## Contacto del negocio
+# Compilar en modo desarrollo
+bun run build:dev
 
-- **Dirección:** Calle Delicias, 17 · 47013 Valladolid (Barrio de Las Delicias)
-- **Teléfono:** [983 08 27 85](tel:+34983082785)
-- **WhatsApp:** [Pedir cita](https://wa.me/34983082785?text=Hola%2C%20quiero%20pedir%20cita%20en%20Peluquer%C3%ADa%20L%C3%B3pez%20Garc%C3%ADa)
-- **Instagram:** [@peluquerialopezgarcia](https://www.instagram.com/peluquerialopezgarcia/)
-- **Facebook:** [Peluquería López García](https://www.facebook.com/peluquerialopezgarcia)
+# Previsualizar la versión de producción
+bun run preview
+
+# Comprobar el código con ESLint
+bun run lint
+
+# Formatear el código
+bun run format
+```
+
+## 🌍 Despliegue
+
+El proyecto utiliza [Lovable](https://lovable.dev/) como entorno de desarrollo y despliegue, con sincronización con este repositorio de GitHub.
+
+La web está publicada bajo su propio dominio:
+
+**[https://peluquerialopezgarcia.es](https://peluquerialopezgarcia.es)**
+
+Repositorio:
+
+[github.com/10198aprieto/peluquerialopezgarcia](https://github.com/10198aprieto/peluquerialopezgarcia)
+
+## 📍 Información del establecimiento
+
+**Peluquería López García**
+
+- Dirección: Calle Delicias, 17, 47013 Valladolid.
+- Barrio: Las Delicias.
+- Teléfono: 983 08 27 85.
+- Cita previa: necesaria.
+- Instagram: [@peluquerialopezgarcia](https://www.instagram.com/peluquerialopezgarcia/)
+- Facebook: [Peluquería López García](https://www.facebook.com/)
+
+## 📄 Licencia
+
+Este proyecto está publicado bajo la licencia **Apache License 2.0**.
+
+Consulta el archivo [LICENSE](LICENSE) para conocer los términos y condiciones de uso, modificación y distribución del código.
+
+---
+
+Desarrollado por **Mateo Fernández Prieto**.
+
+© 2026 Peluquería López García · Las Delicias, Valladolid.
